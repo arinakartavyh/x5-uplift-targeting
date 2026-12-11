@@ -1,0 +1,6 @@
+model,qini_auc,uplift_auc,uplift@10%,uplift@30%
+Response model (not uplift),-0.0052,-0.0081,0.0045,0.0178
+S-learner,0.015,0.0227,0.1266,0.0675
+T-learner,0.0108,0.0163,0.1014,0.059
+Class transformation,0.0117,0.0172,0.1165,0.0547
+X-learner,0.0142,0.0214,0.1236,0.0641

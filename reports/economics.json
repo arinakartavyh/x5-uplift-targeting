@@ -1,0 +1,29 @@
+{
+  "assumptions": {
+    "check_rub": 427.3,
+    "gross_margin": 0.25,
+    "contact_cost_rub": 3.0,
+    "base_clients": 1000000
+  },
+  "value_per_incremental_buyer_rub": 106.83,
+  "final_model": "S-learner",
+  "share_chosen_on_dev_oof": 0.4,
+  "holdout_overall_uplift": 0.0332,
+  "holdout_uplift_in_selected": 0.0551,
+  "profit_per_base_client_rub": {
+    "model_targeting": 1.156,
+    "send_to_everyone": 0.548,
+    "model_minus_everyone": 0.608,
+    "model_minus_everyone_95ci": [
+      -0.06,
+      1.207
+    ],
+    "share_of_bootstrap_where_model_wins": 0.964
+  },
+  "per_1m_clients_rub": {
+    "model_targeting": 1155851,
+    "send_to_everyone": 548151,
+    "sms_sent_model": 400000,
+    "sms_sent_everyone": 1000000
+  }
+}
